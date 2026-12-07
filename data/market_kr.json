@@ -1,12 +1,12 @@
 {
   "indices": {
     "KOSPI": {
-      "close": 5241.55,
-      "change_pct": -5.0146150876995925
+      "close": 5223.94,
+      "change_pct": -0.33596932205169905
     },
     "KOSDAQ": {
-      "close": 711.39,
-      "change_pct": -5.91697194926798
+      "close": 707.27,
+      "change_pct": -0.5791478654465165
     }
   },
   "index_drivers": {
@@ -14,361 +14,361 @@
       {
         "ticker": "005930",
         "name": "삼성전자",
-        "close": 188800.0,
-        "change_pct": -6.07,
-        "marcap": 1103777401190400.0
+        "close": 185400.0,
+        "change_pct": -1.8,
+        "marcap": 1083900053923200.0
       },
       {
         "ticker": "000660",
         "name": "SK하이닉스",
-        "close": 1253000.0,
-        "change_pct": -6.28,
-        "marcap": 885619263529000.0
+        "close": 1230000.0,
+        "change_pct": -1.84,
+        "marcap": 869362884390000.0
       },
       {
         "ticker": "402340",
         "name": "SK스퀘어",
-        "close": 793000.0,
-        "change_pct": -6.82,
-        "marcap": 104615730414000.0
+        "close": 765000.0,
+        "change_pct": -3.53,
+        "marcap": 100921858470000.0
       },
       {
         "ticker": "005935",
         "name": "삼성전자우",
-        "close": 156000.0,
-        "change_pct": -5.4,
-        "marcap": 125169907668000.0
-      },
-      {
-        "ticker": "009150",
-        "name": "삼성전기",
-        "close": 965000.0,
-        "change_pct": -8.96,
-        "marcap": 72079416640000.0
+        "close": 153100.0,
+        "change_pct": -1.86,
+        "marcap": 122843031179300.0
       },
       {
         "ticker": "373220",
         "name": "LG에너지솔루션",
-        "close": 310500.0,
-        "change_pct": -4.9,
-        "marcap": 72657000000000.0
+        "close": 302000.0,
+        "change_pct": -2.74,
+        "marcap": 70668000000000.0
       },
       {
-        "ticker": "034020",
-        "name": "두산에너빌리티",
-        "close": 49500.0,
-        "change_pct": -9.51,
-        "marcap": 31707776727000.0
+        "ticker": "009150",
+        "name": "삼성전기",
+        "close": 953000.0,
+        "change_pct": -1.24,
+        "marcap": 71183092288000.0
+      },
+      {
+        "ticker": "138040",
+        "name": "메리츠금융지주",
+        "close": 127900.0,
+        "change_pct": -3.62,
+        "marcap": 21403716216700.0
+      },
+      {
+        "ticker": "006400",
+        "name": "삼성SDI",
+        "close": 442000.0,
+        "change_pct": -2.0,
+        "marcap": 35618804260000.0
       },
       {
         "ticker": "180640",
         "name": "한진칼",
-        "close": 223500.0,
-        "change_pct": -16.29,
-        "marcap": 14921368462500.0
+        "close": 212500.0,
+        "change_pct": -4.92,
+        "marcap": 14186983437500.0
       },
       {
-        "ticker": "028260",
-        "name": "삼성물산",
-        "close": 288500.0,
-        "change_pct": -4.79,
-        "marcap": 46785347118500.0
-      },
-      {
-        "ticker": "010120",
-        "name": "LS ELECTRIC",
-        "close": 155700.0,
-        "change_pct": -9.48,
-        "marcap": 23355000000000.0
+        "ticker": "012450",
+        "name": "한화에어로스페이스",
+        "close": 708000.0,
+        "change_pct": -1.8,
+        "marcap": 36506887908000.0
       }
     ],
     "up": [
       {
-        "ticker": "086790",
-        "name": "하나금융지주",
-        "close": 124000.0,
-        "change_pct": 1.72,
-        "marcap": 33366441296000.0
-      },
-      {
         "ticker": "010130",
         "name": "고려아연",
-        "close": 895000.0,
-        "change_pct": 2.87,
-        "marcap": 18681307255000.0
+        "close": 1024000.0,
+        "change_pct": 14.41,
+        "marcap": 21373920256000.0
+      },
+      {
+        "ticker": "034730",
+        "name": "SK",
+        "close": 585000.0,
+        "change_pct": 5.6,
+        "marcap": 42414081255000.0
       },
       {
         "ticker": "018260",
         "name": "삼성에스디에스",
-        "close": 238000.0,
-        "change_pct": 2.37,
-        "marcap": 18415916400000.0
+        "close": 259500.0,
+        "change_pct": 9.03,
+        "marcap": 20079539100000.0
       },
       {
-        "ticker": "207940",
-        "name": "삼성바이오로직스",
-        "close": 1314000.0,
-        "change_pct": 0.46,
-        "marcap": 63809089614000.0
+        "ticker": "267250",
+        "name": "HD현대",
+        "close": 144800.0,
+        "change_pct": 12.86,
+        "marcap": 11438198708000.0
+      },
+      {
+        "ticker": "028260",
+        "name": "삼성물산",
+        "close": 297000.0,
+        "change_pct": 2.95,
+        "marcap": 48163771557000.0
+      },
+      {
+        "ticker": "003550",
+        "name": "LG",
+        "close": 103800.0,
+        "change_pct": 7.79,
+        "marcap": 15693730015200.0
       },
       {
         "ticker": "011200",
         "name": "HMM",
-        "close": 23350.0,
-        "change_pct": 0.86,
-        "marcap": 22024606599500.0
+        "close": 24425.0,
+        "change_pct": 4.6,
+        "marcap": 23038587417250.0
       },
       {
-        "ticker": "033780",
-        "name": "KT&G",
-        "close": 170500.0,
-        "change_pct": 1.01,
-        "marcap": 17699682748000.0
+        "ticker": "078930",
+        "name": "GS",
+        "close": 89700.0,
+        "change_pct": 12.13,
+        "marcap": 8332725901500.0
       },
       {
-        "ticker": "005830",
-        "name": "DB손해보험",
-        "close": 164500.0,
-        "change_pct": 1.42,
-        "marcap": 10774807410500.0
+        "ticker": "055550",
+        "name": "신한지주",
+        "close": 89200.0,
+        "change_pct": 2.29,
+        "marcap": 41291725691600.0
       },
       {
-        "ticker": "028050",
-        "name": "삼성E&A",
-        "close": 66200.0,
-        "change_pct": 0.76,
-        "marcap": 12975200000000.0
-      },
-      {
-        "ticker": "030200",
-        "name": "KT",
-        "close": 44350.0,
-        "change_pct": 0.8,
-        "marcap": 11177161729750.0
-      },
-      {
-        "ticker": "280360",
-        "name": "롯데웰푸드",
-        "close": 133500.0,
-        "change_pct": 5.87,
-        "marcap": 1228810629000.0
+        "ticker": "267260",
+        "name": "HD현대일렉트릭",
+        "close": 550000.0,
+        "change_pct": 4.17,
+        "marcap": 19825924250000.0
       }
     ]
   },
   "top_gainers": [
     {
-      "ticker": "065350",
-      "name": "신성델타테크",
-      "close": 42500.0,
-      "change_pct": 29.97,
-      "marcap": 1168067790000.0
+      "ticker": "263860",
+      "name": "지니언스",
+      "close": 70700.0,
+      "change_pct": 29.96,
+      "marcap": 641927720000.0
     },
     {
-      "ticker": "356680",
-      "name": "엑스게이트",
-      "close": 31700.0,
-      "change_pct": 22.63,
-      "marcap": 904828696400.0
+      "ticker": "000210",
+      "name": "DL",
+      "close": 46650.0,
+      "change_pct": 17.21,
+      "marcap": 977591988600.0
     },
     {
-      "ticker": "280360",
-      "name": "롯데웰푸드",
-      "close": 133500.0,
-      "change_pct": 5.87,
-      "marcap": 1228810629000.0
-    },
-    {
-      "ticker": "089970",
-      "name": "브이엠",
-      "close": 41100.0,
-      "change_pct": 4.98,
-      "marcap": 1092687271500.0
-    },
-    {
-      "ticker": "003240",
-      "name": "태광산업",
-      "close": 901000.0,
-      "change_pct": 4.28,
-      "marcap": 1003173400000.0
-    },
-    {
-      "ticker": "002840",
-      "name": "미원상사",
-      "close": 136100.0,
-      "change_pct": 4.05,
-      "marcap": 612450000000.0
-    },
-    {
-      "ticker": "453340",
-      "name": "현대그린푸드",
-      "close": 20100.0,
-      "change_pct": 3.72,
-      "marcap": 652678898700.0
-    },
-    {
-      "ticker": "089590",
-      "name": "제주항공",
-      "close": 8300.0,
-      "change_pct": 3.49,
-      "marcap": 669320175500.0
-    },
-    {
-      "ticker": "001800",
-      "name": "오리온홀딩스",
-      "close": 22400.0,
-      "change_pct": 3.23,
-      "marcap": 1347509004800.0
+      "ticker": "456010",
+      "name": "아이씨티케이",
+      "close": 39050.0,
+      "change_pct": 15.88,
+      "marcap": 572430240250.0
     },
     {
       "ticker": "010130",
       "name": "고려아연",
-      "close": 895000.0,
-      "change_pct": 2.87,
-      "marcap": 18681307255000.0
+      "close": 1024000.0,
+      "change_pct": 14.41,
+      "marcap": 21373920256000.0
+    },
+    {
+      "ticker": "004990",
+      "name": "롯데지주",
+      "close": 25500.0,
+      "change_pct": 14.35,
+      "marcap": 2541426288000.0
+    },
+    {
+      "ticker": "053800",
+      "name": "안랩",
+      "close": 189000.0,
+      "change_pct": 13.58,
+      "marcap": 2102909634000.0
+    },
+    {
+      "ticker": "003380",
+      "name": "하림지주",
+      "close": 12630.0,
+      "change_pct": 12.97,
+      "marcap": 1414630993230.0
+    },
+    {
+      "ticker": "052400",
+      "name": "코나아이",
+      "close": 27150.0,
+      "change_pct": 12.89,
+      "marcap": 578907395400.0
+    },
+    {
+      "ticker": "267250",
+      "name": "HD현대",
+      "close": 144800.0,
+      "change_pct": 12.86,
+      "marcap": 11438198708000.0
+    },
+    {
+      "ticker": "089590",
+      "name": "제주항공",
+      "close": 9350.0,
+      "change_pct": 12.65,
+      "marcap": 753993209750.0
     }
   ],
   "top_losers": [
     {
-      "ticker": "0158S0",
-      "name": "엘리스",
-      "close": 54200.0,
-      "change_pct": -19.35,
-      "marcap": 603184428800.0
+      "ticker": "226950",
+      "name": "올릭스",
+      "close": 97500.0,
+      "change_pct": -11.12,
+      "marcap": 2230298655000.0
     },
     {
-      "ticker": "950160",
-      "name": "코오롱티슈진",
-      "close": 12680.0,
-      "change_pct": -18.14,
-      "marcap": 1077421628800.0
+      "ticker": "092870",
+      "name": "엑시콘",
+      "close": 57000.0,
+      "change_pct": -10.94,
+      "marcap": 743895429000.0
     },
     {
-      "ticker": "347700",
-      "name": "스피어",
-      "close": 21500.0,
-      "change_pct": -17.62,
-      "marcap": 1108354283000.0
+      "ticker": "089970",
+      "name": "브이엠",
+      "close": 36700.0,
+      "change_pct": -10.71,
+      "marcap": 975708585500.0
     },
     {
-      "ticker": "089890",
-      "name": "코세스",
-      "close": 32650.0,
-      "change_pct": -16.39,
-      "marcap": 541499009300.0
+      "ticker": "347850",
+      "name": "디앤디파마텍",
+      "close": 37950.0,
+      "change_pct": -9.96,
+      "marcap": 1745555372550.0
     },
     {
-      "ticker": "180640",
-      "name": "한진칼",
-      "close": 223500.0,
-      "change_pct": -16.29,
-      "marcap": 14921368462500.0
+      "ticker": "950260",
+      "name": "인제니아테라퓨틱스(Reg.S)",
+      "close": 28600.0,
+      "change_pct": -9.49,
+      "marcap": 1414115760200.0
     },
     {
-      "ticker": "126340",
-      "name": "비나텍",
-      "close": 110900.0,
-      "change_pct": -14.16,
-      "marcap": 796307912600.0
+      "ticker": "085620",
+      "name": "미래에셋생명",
+      "close": 21600.0,
+      "change_pct": -9.24,
+      "marcap": 2919888000000.0
     },
     {
-      "ticker": "277810",
-      "name": "레인보우로보틱스",
-      "close": 512000.0,
-      "change_pct": -14.09,
-      "marcap": 9932727296000.0
+      "ticker": "468530",
+      "name": "프로티나",
+      "close": 57700.0,
+      "change_pct": -8.99,
+      "marcap": 640767039600.0
     },
     {
-      "ticker": "290550",
-      "name": "디케이티",
-      "close": 31000.0,
-      "change_pct": -13.89,
-      "marcap": 620038130000.0
+      "ticker": "456160",
+      "name": "지투지바이오",
+      "close": 47400.0,
+      "change_pct": -8.85,
+      "marcap": 789869097000.0
     },
     {
-      "ticker": "082270",
-      "name": "젬백스",
-      "close": 11200.0,
-      "change_pct": -13.58,
-      "marcap": 509382574400.0
+      "ticker": "010060",
+      "name": "OCI홀딩스",
+      "close": 179100.0,
+      "change_pct": -8.29,
+      "marcap": 3330556495200.0
     },
     {
-      "ticker": "095340",
-      "name": "ISC",
-      "close": 121900.0,
-      "change_pct": -13.05,
-      "marcap": 2583921370200.0
+      "ticker": "122640",
+      "name": "예스티",
+      "close": 24700.0,
+      "change_pct": -7.84,
+      "marcap": 534787727500.0
     }
   ],
   "top_marcap": [
     {
       "ticker": "005930",
       "name": "삼성전자",
-      "close": 188800.0,
-      "change_pct": -6.07,
-      "marcap": 1103777401190400.0
+      "close": 185400.0,
+      "change_pct": -1.8,
+      "marcap": 1083900053923200.0
     },
     {
       "ticker": "000660",
       "name": "SK하이닉스",
-      "close": 1253000.0,
-      "change_pct": -6.28,
-      "marcap": 885619263529000.0
+      "close": 1230000.0,
+      "change_pct": -1.84,
+      "marcap": 869362884390000.0
     },
     {
       "ticker": "005935",
       "name": "삼성전자우",
-      "close": 156000.0,
-      "change_pct": -5.4,
-      "marcap": 125169907668000.0
+      "close": 153100.0,
+      "change_pct": -1.86,
+      "marcap": 122843031179300.0
     },
     {
       "ticker": "402340",
       "name": "SK스퀘어",
-      "close": 793000.0,
-      "change_pct": -6.82,
-      "marcap": 104615730414000.0
-    },
-    {
-      "ticker": "373220",
-      "name": "LG에너지솔루션",
-      "close": 310500.0,
-      "change_pct": -4.9,
-      "marcap": 72657000000000.0
+      "close": 765000.0,
+      "change_pct": -3.53,
+      "marcap": 100921858470000.0
     },
     {
       "ticker": "009150",
       "name": "삼성전기",
-      "close": 965000.0,
-      "change_pct": -8.96,
-      "marcap": 72079416640000.0
+      "close": 953000.0,
+      "change_pct": -1.24,
+      "marcap": 71183092288000.0
+    },
+    {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
+      "close": 302000.0,
+      "change_pct": -2.74,
+      "marcap": 70668000000000.0
     },
     {
       "ticker": "207940",
       "name": "삼성바이오로직스",
-      "close": 1314000.0,
-      "change_pct": 0.46,
-      "marcap": 63809089614000.0
+      "close": 1329000.0,
+      "change_pct": 1.14,
+      "marcap": 64537503879000.0
     },
     {
       "ticker": "005380",
       "name": "현대차",
-      "close": 269500.0,
-      "change_pct": -3.75,
-      "marcap": 54834219594000.0
+      "close": 266500.0,
+      "change_pct": -1.11,
+      "marcap": 54223820118000.0
     },
     {
       "ticker": "032830",
       "name": "삼성생명",
-      "close": 271000.0,
-      "change_pct": -3.21,
-      "marcap": 54200000000000.0
+      "close": 269500.0,
+      "change_pct": -0.55,
+      "marcap": 53900000000000.0
     },
     {
       "ticker": "105560",
       "name": "KB금융",
-      "close": 149300.0,
-      "change_pct": -0.8,
-      "marcap": 52954878686200.0
+      "close": 149400.0,
+      "change_pct": 0.07,
+      "marcap": 52990347459600.0
     }
   ],
   "source": "FinanceDataReader (KRX)"
