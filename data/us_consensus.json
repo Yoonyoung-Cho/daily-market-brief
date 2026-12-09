@@ -1,5 +1,5 @@
 {
-  "_as_of": "2026-12-09",
+  "_as_of": "2026-12-10",
   "AAPL": {
     "name": "Apple",
     "theme": "빅테크",
@@ -18,7 +18,7 @@
     "pt_mean": 348.62158,
     "pt_high": 425.0,
     "pt_low": 250.0,
-    "price": 352.8099
+    "price": 352.27
   },
   "MSFT": {
     "name": "Microsoft",
@@ -35,17 +35,17 @@
       55
     ],
     "prev_buy": 53,
-    "pt_mean": 636.17645,
+    "pt_mean": 636.5469,
     "pt_high": 870.0,
     "pt_low": 440.0,
-    "price": 477.31
+    "price": 457.89
   },
   "GOOGL": {
     "name": "Alphabet",
     "theme": "빅테크",
     "strongBuy": 11,
     "buy": 42,
-    "hold": 6,
+    "hold": 7,
     "sell": 0,
     "strongSell": 0,
     "buy_trend": [
@@ -55,16 +55,16 @@
       53
     ],
     "prev_buy": 57,
-    "pt_mean": 394.38742,
+    "pt_mean": 392.67126,
     "pt_high": 500.0,
     "pt_low": 300.0,
-    "price": 286.425
+    "price": 282.54
   },
   "AMZN": {
     "name": "Amazon",
     "theme": "빅테크",
     "strongBuy": 14,
-    "buy": 45,
+    "buy": 46,
     "hold": 3,
     "sell": 0,
     "strongSell": 0,
@@ -72,19 +72,19 @@
       60,
       59,
       59,
-      59
+      60
     ],
     "prev_buy": 60,
-    "pt_mean": 326.67368,
+    "pt_mean": 326.64624,
     "pt_high": 405.0,
     "pt_low": 230.0,
-    "price": 260.4655
+    "price": 257.55
   },
   "META": {
     "name": "Meta Platforms",
     "theme": "빅테크",
     "strongBuy": 11,
-    "buy": 45,
+    "buy": 46,
     "hold": 5,
     "sell": 1,
     "strongSell": 0,
@@ -92,20 +92,20 @@
       55,
       56,
       55,
-      56
+      57
     ],
     "prev_buy": 55,
-    "pt_mean": 844.2607,
+    "pt_mean": 842.9173,
     "pt_high": 1050.0,
     "pt_low": 685.0,
-    "price": 663.425
+    "price": 651.17
   },
   "TSLA": {
     "name": "Tesla",
     "theme": "빅테크",
     "strongBuy": 5,
     "buy": 15,
-    "hold": 22,
+    "hold": 23,
     "sell": 1,
     "strongSell": 2,
     "buy_trend": [
@@ -115,10 +115,10 @@
       20
     ],
     "prev_buy": 19,
-    "pt_mean": 411.44025,
+    "pt_mean": 409.7393,
     "pt_high": 600.0,
     "pt_low": 128.11,
-    "price": 361.64
+    "price": 349.02
   },
   "NVDA": {
     "name": "NVIDIA",
@@ -138,7 +138,7 @@
     "pt_mean": 236.59035,
     "pt_high": 369.0,
     "pt_low": 130.0,
-    "price": 130.67
+    "price": 132.82
   },
   "AVGO": {
     "name": "Broadcom",
@@ -158,27 +158,27 @@
     "pt_mean": 516.62103,
     "pt_high": 660.0,
     "pt_low": 398.4699,
-    "price": 308.865
+    "price": 316.37
   },
   "AMD": {
     "name": "AMD",
     "theme": "AI반도체",
-    "strongBuy": 5,
+    "strongBuy": 6,
     "buy": 42,
-    "hold": 7,
+    "hold": 6,
     "sell": 0,
     "strongSell": 0,
     "buy_trend": [
       45,
       44,
       48,
-      47
+      48
     ],
     "prev_buy": 45,
     "pt_mean": 646.82446,
     "pt_high": 1250.0,
     "pt_low": 500.0,
-    "price": 418.44
+    "price": 437.85
   },
   "TSM": {
     "name": "TSMC",
@@ -197,7 +197,7 @@
     "pt_mean": 590.09296,
     "pt_high": 1000.0,
     "pt_low": 440.0,
-    "price": 338.735
+    "price": 341.43
   },
   "MU": {
     "name": "Micron",
@@ -214,10 +214,10 @@
       44
     ],
     "prev_buy": 45,
-    "pt_mean": 1472.8,
+    "pt_mean": 1450.5778,
     "pt_high": 3000.0,
     "pt_low": 361.0,
-    "price": 668.34
+    "price": 739.08
   },
   "ASML": {
     "name": "ASML",
@@ -234,10 +234,10 @@
       38
     ],
     "prev_buy": 38,
-    "pt_mean": 2079.06,
-    "pt_high": 2857.4465,
-    "pt_low": 840.73035,
-    "price": 1332.135
+    "pt_mean": 2084.4966,
+    "pt_high": 2864.9182,
+    "pt_low": 842.9287,
+    "price": 1309.24
   },
   "ARM": {
     "name": "Arm Holdings",
@@ -253,10 +253,10 @@
       28,
       28
     ],
-    "pt_mean": 267.41953,
+    "pt_mean": 269.105,
     "pt_high": 500.0,
     "pt_low": 125.0,
-    "price": 152.9156
+    "price": 161.14
   },
   "MRVL": {
     "name": "Marvell",
@@ -273,10 +273,10 @@
       36
     ],
     "prev_buy": 40,
-    "pt_mean": 256.04712,
+    "pt_mean": 254.33054,
     "pt_high": 370.0,
     "pt_low": 145.0,
-    "price": 146.955
+    "price": 153.88
   },
   "QCOM": {
     "name": "Qualcomm",
@@ -296,6 +296,6 @@
     "pt_mean": 185.42857,
     "pt_high": 305.0,
     "pt_low": 100.0,
-    "price": 156.55
+    "price": 160.97
   }
 }
