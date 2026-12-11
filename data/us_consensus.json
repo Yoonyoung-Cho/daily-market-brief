@@ -1,5 +1,5 @@
 {
-  "_as_of": "2026-12-10",
+  "_as_of": "2026-12-11",
   "AAPL": {
     "name": "Apple",
     "theme": "빅테크",
@@ -15,10 +15,10 @@
       26
     ],
     "prev_buy": 25,
-    "pt_mean": 348.62158,
+    "pt_mean": 349.41104,
     "pt_high": 425.0,
     "pt_low": 250.0,
-    "price": 352.27
+    "price": 341.43
   },
   "MSFT": {
     "name": "Microsoft",
@@ -38,7 +38,7 @@
     "pt_mean": 636.5469,
     "pt_high": 870.0,
     "pt_low": 440.0,
-    "price": 457.89
+    "price": 441.6
   },
   "GOOGL": {
     "name": "Alphabet",
@@ -55,10 +55,10 @@
       53
     ],
     "prev_buy": 57,
-    "pt_mean": 392.67126,
+    "pt_mean": 392.16037,
     "pt_high": 500.0,
     "pt_low": 300.0,
-    "price": 282.54
+    "price": 271.98
   },
   "AMZN": {
     "name": "Amazon",
@@ -78,7 +78,7 @@
     "pt_mean": 326.64624,
     "pt_high": 405.0,
     "pt_low": 230.0,
-    "price": 257.55
+    "price": 249.89
   },
   "META": {
     "name": "Meta Platforms",
@@ -98,33 +98,33 @@
     "pt_mean": 842.9173,
     "pt_high": 1050.0,
     "pt_low": 685.0,
-    "price": 651.17
+    "price": 649.34
   },
   "TSLA": {
     "name": "Tesla",
     "theme": "빅테크",
-    "strongBuy": 5,
+    "strongBuy": 6,
     "buy": 15,
-    "hold": 23,
+    "hold": 22,
     "sell": 1,
     "strongSell": 2,
     "buy_trend": [
       19,
       20,
       22,
-      20
+      21
     ],
     "prev_buy": 19,
     "pt_mean": 409.7393,
     "pt_high": 600.0,
     "pt_low": 128.11,
-    "price": 349.02
+    "price": 347.87
   },
   "NVDA": {
     "name": "NVIDIA",
     "theme": "AI반도체",
     "strongBuy": 11,
-    "buy": 39,
+    "buy": 40,
     "hold": 12,
     "sell": 2,
     "strongSell": 0,
@@ -132,13 +132,13 @@
       59,
       59,
       50,
-      50
+      51
     ],
     "prev_buy": 59,
-    "pt_mean": 236.59035,
-    "pt_high": 369.0,
+    "pt_mean": 232.59729,
+    "pt_high": 350.0,
     "pt_low": 130.0,
-    "price": 132.82
+    "price": 125.57
   },
   "AVGO": {
     "name": "Broadcom",
@@ -155,10 +155,10 @@
       47
     ],
     "prev_buy": 47,
-    "pt_mean": 516.62103,
+    "pt_mean": 501.74872,
     "pt_high": 660.0,
-    "pt_low": 398.4699,
-    "price": 316.37
+    "pt_low": 350.0,
+    "price": 322.66
   },
   "AMD": {
     "name": "AMD",
@@ -175,10 +175,10 @@
       48
     ],
     "prev_buy": 45,
-    "pt_mean": 646.82446,
+    "pt_mean": 646.19183,
     "pt_high": 1250.0,
     "pt_low": 500.0,
-    "price": 437.85
+    "price": 407.45
   },
   "TSM": {
     "name": "TSMC",
@@ -189,15 +189,16 @@
     "sell": 0,
     "strongSell": 0,
     "buy_trend": [
-      null,
+      20,
       20,
       20,
       20
     ],
+    "prev_buy": 20,
     "pt_mean": 590.09296,
     "pt_high": 1000.0,
     "pt_low": 440.0,
-    "price": 341.43
+    "price": 324.26
   },
   "MU": {
     "name": "Micron",
@@ -214,10 +215,10 @@
       44
     ],
     "prev_buy": 45,
-    "pt_mean": 1450.5778,
+    "pt_mean": 1431.6888,
     "pt_high": 3000.0,
     "pt_low": 361.0,
-    "price": 739.08
+    "price": 709.77
   },
   "ASML": {
     "name": "ASML",
@@ -234,29 +235,30 @@
       38
     ],
     "prev_buy": 38,
-    "pt_mean": 2084.4966,
-    "pt_high": 2864.9182,
-    "pt_low": 842.9287,
-    "price": 1309.24
+    "pt_mean": 2061.083,
+    "pt_high": 2831.8948,
+    "pt_low": 833.48413,
+    "price": 1247.01
   },
   "ARM": {
     "name": "Arm Holdings",
     "theme": "AI반도체",
-    "strongBuy": 8,
-    "buy": 20,
-    "hold": 14,
+    "strongBuy": 9,
+    "buy": 21,
+    "hold": 13,
     "sell": 1,
     "strongSell": 0,
     "buy_trend": [
-      null,
       29,
       28,
-      28
+      29,
+      30
     ],
+    "prev_buy": 29,
     "pt_mean": 269.105,
     "pt_high": 500.0,
     "pt_low": 125.0,
-    "price": 161.14
+    "price": 152.12
   },
   "MRVL": {
     "name": "Marvell",
@@ -273,10 +275,10 @@
       36
     ],
     "prev_buy": 40,
-    "pt_mean": 254.33054,
+    "pt_mean": 254.33058,
     "pt_high": 370.0,
     "pt_low": 145.0,
-    "price": 153.88
+    "price": 145.17
   },
   "QCOM": {
     "name": "Qualcomm",
@@ -296,6 +298,6 @@
     "pt_mean": 185.42857,
     "pt_high": 305.0,
     "pt_low": 100.0,
-    "price": 160.97
+    "price": 151.96
   }
 }
