@@ -4,6 +4,36 @@
   "reports": [
     {
       "date": "2026-12-11",
+      "category": "산업",
+      "title": "평년 대비 높은 4Q 대출성장률 예상. 긍정적 효과는 1H27에 나타날 것\n                        \n                            \n                                평년 대비 높은 4Q 대출성장률 예상. 긍정적 효과는 1H27에 나타날 것\n                                \n                                    평년 대비 높은 4Q 대출성장률 예상. 긍정적 효과는 1H27에 나타날 것",
+      "ticker": null,
+      "authors": "전배승",
+      "broker": "LS증권",
+      "report_idx": "654913",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654913"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "시장",
+      "title": "[마켓 BEAT] 적응했다는 것은 강하다는 증거\n                        \n                            \n                                [마켓 BEAT] 적응했다는 것은 강하다는 증거\n                                \n                                    [마켓 BEAT] 적응했다는 것은 강하다는 증거",
+      "ticker": null,
+      "authors": "리서치센터 투자전략실",
+      "broker": "LS증권",
+      "report_idx": "654912",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654912"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "산업",
+      "title": "11월 미국 CPI: 휘발유 급락에 전월비 하락, 주거비 일시적 반등\n                        \n                            \n                                11월 미국 CPI: 휘발유 급락에 전월비 하락, 주거비 일시적 반등\n                                \n                                    11월 미국 CPI: 휘발유 급락에 전월비 하락, 주거비 일시적 반등",
+      "ticker": null,
+      "authors": "박지빈",
+      "broker": "LS증권",
+      "report_idx": "654911",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654911"
+    },
+    {
+      "date": "2026-12-11",
       "category": "시장",
       "title": "YUANTA Research | Daily Digital Asset \n                        \n                            \n                                YUANTA Research   |   Daily Digital Asset \n                                \n                                    YUANTA Research | Daily Digital Asset",
       "ticker": null,
@@ -171,42 +201,12 @@
       "broker": "메리츠증권",
       "report_idx": "654894",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654894"
-    },
-    {
-      "date": "2026-12-11",
-      "category": "산업",
-      "title": "변화하는 공급망 질서, 해운 빅사이클\n                        \n                            \n                                변화하는 공급망 질서,   해운 빅사이클\n                                \n                                    변화하는 공급망 질서, 해운 빅사이클",
-      "ticker": null,
-      "authors": "최진영,이지니",
-      "broker": "대신증권",
-      "report_idx": "654893",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654893"
-    },
-    {
-      "date": "2026-12-11",
-      "category": "산업",
-      "title": "아직 반영되지 않은 성장 \n                        \n                            \n                                아직 반영되지 않은 성장 \n                                \n                                    아직 반영되지 않은 성장",
-      "ticker": null,
-      "authors": "홍가혜,성하원",
-      "broker": "대신증권",
-      "report_idx": "654892",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654892"
-    },
-    {
-      "date": "2026-12-11",
-      "category": "기업",
-      "title": "HK이노엔(195940) 2027년, K-CAB의 전환점\n                        \n                            \n                                HK이노엔(195940) 2027년,  K-CAB의 전환점\n                                \n                                    2027년, K-CAB의 전환점",
-      "ticker": "195940",
-      "authors": "홍가혜,성하원",
-      "broker": "대신증권",
-      "report_idx": "654891",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654891"
     }
   ],
   "by_category": {
-    "시장": 10,
+    "시장": 11,
     "산업": 8,
-    "기업": 2
+    "기업": 1
   },
   "top_tickers": [
     {
@@ -215,14 +215,6 @@
       "sample_title": "현대모비스(012330) 이제는 전동화 회복과 로보틱스 확장이 부각될 시점 \n                        \n                            \n                                현대모비스(012330) 이제는 전동화 회복과 로보틱스 확장이 부각될 시점 \n                                \n                                    이제는 전동화 회복과 로보틱스 확장이 부각될 시점",
       "brokers": [
         "한화투자증권"
-      ]
-    },
-    {
-      "ticker": "195940",
-      "count": 1,
-      "sample_title": "HK이노엔(195940) 2027년, K-CAB의 전환점\n                        \n                            \n                                HK이노엔(195940) 2027년,  K-CAB의 전환점\n                                \n                                    2027년, K-CAB의 전환점",
-      "brokers": [
-        "대신증권"
       ]
     }
   ],

@@ -55093,5 +55093,62 @@
     "points": [],
     "extracted": true,
     "ingested_at": "2026-12-11 09:53"
+  },
+  "654913": {
+    "report_idx": "654913",
+    "date": "2026-12-11",
+    "category": "산업",
+    "title": "평년 대비 높은 4Q 대출성장률 예상. 긍정적 효과는 1H27에 나타날 것\n                        \n                            \n                                평년 대비 높은 4Q 대출성장률 예상. 긍정적 효과는 1H27에 나타날 것\n                                \n                                    평년 대비 높은 4Q 대출성장률 예상. 긍정적 효과는 1H27에 나타날 것",
+    "ticker": null,
+    "name": "",
+    "broker": "LS증권",
+    "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654913",
+    "opinion": null,
+    "target_price": null,
+    "has_concern": true,
+    "concern_excerpt": "수준을 기록. 주담대는 주택거래 감소와 전세자금 수요둔화에도 중도금/이주비대출 등 집단대출 취급확대로 높은 수준의 증가세를 이어감(10월: +3.3조원, 11월: +3.6조원). 기",
+    "summary": "10~11 월 대출성장률 1.2% · 1H27 탄력적 이자이익 증가 예상",
+    "points": [
+      "10~11 월 대출성장률 1.2%",
+      "1H27 탄력적 이자이익 증가 예상"
+    ],
+    "extracted": true,
+    "ingested_at": "2026-12-12 09:59"
+  },
+  "654912": {
+    "report_idx": "654912",
+    "date": "2026-12-11",
+    "category": "시장",
+    "title": "[마켓 BEAT] 적응했다는 것은 강하다는 증거\n                        \n                            \n                                [마켓 BEAT] 적응했다는 것은 강하다는 증거\n                                \n                                    [마켓 BEAT] 적응했다는 것은 강하다는 증거",
+    "ticker": null,
+    "name": "",
+    "broker": "LS증권",
+    "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654912",
+    "opinion": null,
+    "target_price": null,
+    "has_concern": true,
+    "concern_excerpt": "환매가 동반되며 하단을 지켰던 주간. 엔비디아의 공시 불확실성과 블룸버그 인텔리전스의 네오클라우드 CAPEX 전망치 하향 등이 AI 사이클단에 내재된 잠재 리스 크들을 부각. 오라클의",
+    "summary": "적응했다는 것은 강하다는 증거 Market | 황산해 | RA | 성현영 | 한국 증시 Review: 이벤트 소화의 결과는 적응 (KOSPI +2.09% +3.1…",
+    "points": [],
+    "extracted": true,
+    "ingested_at": "2026-12-12 09:59"
+  },
+  "654911": {
+    "report_idx": "654911",
+    "date": "2026-12-11",
+    "category": "산업",
+    "title": "11월 미국 CPI: 휘발유 급락에 전월비 하락, 주거비 일시적 반등\n                        \n                            \n                                11월 미국 CPI: 휘발유 급락에 전월비 하락, 주거비 일시적 반등\n                                \n                                    11월 미국 CPI: 휘발유 급락에 전월비 하락, 주거비 일시적 반등",
+    "ticker": null,
+    "name": "",
+    "broker": "LS증권",
+    "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654911",
+    "opinion": null,
+    "target_price": null,
+    "has_concern": true,
+    "concern_excerpt": "유지했다. 근원 세부항목 개선, 주거 외 서비스·상품 둔화 근원 상품가격은 중고차 가격 하락(-1.6%)에 기인해 -0.1%MoM 하락 전환했 다. 주거 임대료 제외 서비스 상승률은",
+    "summary": "",
+    "points": [],
+    "extracted": true,
+    "ingested_at": "2026-12-12 09:59"
   }
 }
