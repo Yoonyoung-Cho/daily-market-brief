@@ -3,266 +3,228 @@
   "source_url": "https://consensus.hankyung.com/",
   "reports": [
     {
-      "date": "2026-12-18",
-      "category": "시장",
-      "title": "start with ibks\n                        \n                            \n                                start with ibks\n                                \n                                    start with ibks",
-      "ticker": null,
-      "authors": "투자분석부",
-      "broker": "IBK투자증권",
-      "report_idx": "655045",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655045"
+      "date": "2026-12-21",
+      "category": "기업",
+      "title": "심텍(222800) 업황 및 실적 호조세 지속 중 \n                        \n                            \n                                심텍(222800) 업황 및 실적 호조세 지속 중 \n                                \n                                    업황 및 실적 호조세 지속 중",
+      "ticker": "222800",
+      "authors": "백종석,김지은",
+      "broker": "한국IR협의회",
+      "report_idx": "655078",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655078"
     },
     {
-      "date": "2026-12-18",
-      "category": "시장",
-      "title": "ibks morning brief\n                        \n                            \n                                ibks morning brief\n                                \n                                    ibks morning brief",
-      "ticker": null,
-      "authors": "기간산업분석부·혁신기업분석부",
-      "broker": "IBK투자증권",
-      "report_idx": "655044",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655044"
-    },
-    {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "category": "산업",
-      "title": "[인터넷/게임] IBKS Daily\n                        \n                            \n                                [인터넷/게임] IBKS Daily\n                                \n                                    [인터넷/게임] IBKS Daily",
+      "title": "배당의 재개와 배당의 매력은 다르다\n                        \n                            \n                                배당의 재개와 배당의 매력은 다르다\n                                \n                                    배당의 재개와 배당의 매력은 다르다",
       "ticker": null,
-      "authors": "이승훈, 박상준",
-      "broker": "IBK투자증권",
-      "report_idx": "655043",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655043"
+      "authors": "김현수",
+      "broker": "상상인증권",
+      "report_idx": "655077",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655077"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
+      "category": "산업",
+      "title": "텐센트의 YG 지분 이관, 협력에 변함은 없다\n                        \n                            \n                                텐센트의 YG 지분 이관, 협력에 변함은 없다\n                                \n                                    텐센트의 YG 지분 이관, 협력에 변함은 없다",
+      "ticker": null,
+      "authors": "이나라",
+      "broker": "상상인증권",
+      "report_idx": "655076",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655076"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "산업",
+      "title": "중남미,진입장벽이 낮아진다면?\n                        \n                            \n                                중남미,진입장벽이 낮아진다면?\n                                \n                                    중남미,진입장벽이 낮아진다면?",
+      "ticker": null,
+      "authors": "송지연",
+      "broker": "상상인증권",
+      "report_idx": "655075",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655075"
+    },
+    {
+      "date": "2026-12-21",
       "category": "기업",
-      "title": "SK텔레콤(017670) 실적은 쉬어가도 방향은 그대로\n                        \n                            \n                                SK텔레콤(017670) 실적은 쉬어가도 방향은 그대로\n                                \n                                    실적은 쉬어가도 방향은 그대로",
-      "ticker": "017670",
-      "authors": "김태현, 고혁진",
-      "broker": "IBK투자증권",
-      "report_idx": "655042",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655042"
+      "title": "와이지엔터테인먼트(122870) TME와의 본격적 협업을 통한 IP 모멘텀 확대 \n                        \n                            \n                                와이지엔터테인먼트(122870) TME와의 본격적 협업을 통한 IP 모멘텀 확대 \n                                \n                                    TME와의 본격적 협업을 통한 IP 모멘텀 확대",
+      "ticker": "122870",
+      "authors": "박수영",
+      "broker": "한화투자증권",
+      "report_idx": "655074",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655074"
     },
     {
-      "date": "2026-12-18",
-      "category": "기업",
-      "title": "삼성전기(009150) 예정된 분기 사상 최대 실적\n                        \n                            \n                                삼성전기(009150) 예정된 분기 사상 최대 실적\n                                \n                                    예정된 분기 사상 최대 실적",
-      "ticker": "009150",
-      "authors": "김운호",
-      "broker": "IBK투자증권",
-      "report_idx": "655041",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655041"
+      "date": "2026-12-21",
+      "category": "채권",
+      "title": "수급이 주도하는 질서 \n                        \n                            \n                                수급이 주도하는 질서 \n                                \n                                    수급이 주도하는 질서",
+      "ticker": null,
+      "authors": "김성수",
+      "broker": "한화투자증권",
+      "report_idx": "655073",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655073"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
+      "category": "시장",
+      "title": "yuanta daily market view\n                        \n                            \n                                yuanta daily market view\n                                \n                                    yuanta daily market view",
+      "ticker": null,
+      "authors": "리서치센터",
+      "broker": "유안타증권",
+      "report_idx": "655072",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655072"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "채권",
+      "title": "유안타채권Daily\n                        \n                            \n                                유안타채권Daily\n                                \n                                    유안타채권Daily",
+      "ticker": null,
+      "authors": "이현수",
+      "broker": "유안타증권",
+      "report_idx": "655071",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655071"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "산업",
+      "title": "반도체 업종 Update: Micron이 답한 것 \n                        \n                            \n                                반도체 업종 Update: Micron이 답한 것 \n                                \n                                    반도체 업종 Update: Micron이 답한 것",
+      "ticker": null,
+      "authors": "백길현,임석민",
+      "broker": "유안타증권",
+      "report_idx": "655070",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655070"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "",
+      "title": "지수 정기변경 앞둔 패시브 순유입, 연말 분배금에 액티브는 대거 순유출\n                        \n                            \n                                지수 정기변경 앞둔 패시브 순유입,  연말 분배금에 액티브는 대거 순유출\n                                \n                                    지수 정기변경 앞둔 패시브 순유입, 연말 분배금에 액티브는 대거 순유출",
+      "ticker": null,
+      "authors": "김용구,김세빈",
+      "broker": "유안타증권",
+      "report_idx": "655069",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655069"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "시장",
+      "title": "유안타 클라스: Weekly Hot Stocks \n                        \n                            \n                                유안타 클라스: Weekly Hot Stocks \n                                \n                                    유안타 클라스: Weekly Hot Stocks",
+      "ticker": null,
+      "authors": "리서치센터",
+      "broker": "유안타증권",
+      "report_idx": "655068",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655068"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "",
+      "title": "연말에도 멈추지 않는 외국인 매도 \n                        \n                            \n                                연말에도 멈추지 않는 외국인 매도  \n                                \n                                    연말에도 멈추지 않는 외국인 매도",
+      "ticker": null,
+      "authors": "이상현",
+      "broker": "메리츠증권",
+      "report_idx": "655067",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655067"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "산업",
+      "title": "Retail Weekly Talk\n                        \n                            \n                                Retail Weekly Talk\n                                \n                                    Retail Weekly Talk",
+      "ticker": null,
+      "authors": "김정욱",
+      "broker": "메리츠증권",
+      "report_idx": "655066",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655066"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "산업",
+      "title": "F&B Weekly Talk\n                        \n                            \n                                F&B Weekly Talk\n                                \n                                    F&B Weekly Talk",
+      "ticker": null,
+      "authors": "김정욱",
+      "broker": "메리츠증권",
+      "report_idx": "655065",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655065"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "산업",
+      "title": "F&B Morning Talk\n                        \n                            \n                                F&B Morning Talk\n                                \n                                    F&B Morning Talk",
+      "ticker": null,
+      "authors": "김정욱",
+      "broker": "메리츠증권",
+      "report_idx": "655064",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655064"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "산업",
+      "title": "통신서비스 weekly\n                        \n                            \n                                통신서비스 weekly\n                                \n                                    통신서비스 weekly",
+      "ticker": null,
+      "authors": "정지수,박건영",
+      "broker": "메리츠증권",
+      "report_idx": "655063",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655063"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "산업",
+      "title": "inernet/game coverage at at glance\n                        \n                            \n                                inernet/game coverage at at glance\n                                \n                                    inernet/game coverage at at glance",
+      "ticker": null,
+      "authors": "이효진,김수민",
+      "broker": "메리츠증권",
+      "report_idx": "655062",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655062"
+    },
+    {
+      "date": "2026-12-21",
+      "category": "시장",
+      "title": "morning meeting brief\n                        \n                            \n                                morning meeting brief\n                                \n                                    morning meeting brief",
+      "ticker": null,
+      "authors": "리서치센터",
+      "broker": "대신증권",
+      "report_idx": "655061",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655061"
+    },
+    {
+      "date": "2026-12-21",
       "category": "시장",
       "title": "wake up! 아침에 슼\n                        \n                            \n                                wake up! 아침에 슼\n                                \n                                    wake up! 아침에 슼",
       "ticker": null,
-      "authors": "SK증권 리서치센터",
-      "broker": "SK증권",
-      "report_idx": "655040",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655040"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "산업",
-      "title": "Next phase: 행동형 Agent의 확산\n                        \n                            \n                                Next phase: 행동형 Agent의 확산\n                                \n                                    Next phase: 행동형 Agent의 확산",
-      "ticker": null,
-      "authors": "한동희",
-      "broker": "SK증권",
-      "report_idx": "655039",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655039"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "산업",
-      "title": "[ESG snapshot] 더 이상 마지노선 아닌 2℃, 변화에 순응할 때\n                        \n                            \n                                [ESG snapshot] 더 이상 마지노선 아닌 2℃, 변화에 순응할 때\n                                \n                                    [ESG snapshot] 더 이상 마지노선 아닌 2℃, 변화에 순응할 때",
-      "ticker": null,
-      "authors": "나승두",
-      "broker": "SK증권",
-      "report_idx": "655038",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655038"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "산업",
-      "title": "2027년 SI 기업 역할 부각\n                        \n                            \n                                2027년 SI 기업 역할 부각\n                                \n                                    2027년 SI 기업 역할 부각",
-      "ticker": null,
-      "authors": "선유진",
-      "broker": "LS증권",
-      "report_idx": "655037",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655037"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "산업",
-      "title": "해약환급금준비금 제도개선 논의 본격화\n                        \n                            \n                                해약환급금준비금 제도개선 논의 본격화\n                                \n                                    해약환급금준비금 제도개선 논의 본격화",
-      "ticker": null,
-      "authors": "전배승",
-      "broker": "LS증권",
-      "report_idx": "655036",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655036"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "시장",
-      "title": "LS증권 주간 Global ESG News\n                        \n                            \n                                LS증권 주간 Global ESG News\n                                \n                                    LS증권 주간 Global ESG News",
-      "ticker": null,
       "authors": "리서치센터",
-      "broker": "LS증권",
-      "report_idx": "655035",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655035"
+      "broker": "SK증권",
+      "report_idx": "655060",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655060"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "category": "시장",
-      "title": "[마켓 BEAT] AI 내러티브의 전환, 성장과 비용의 공방 \n                        \n                            \n                                [마켓 BEAT] AI 내러티브의 전환, 성장과 비용의 공방 \n                                \n                                    [마켓 BEAT] AI 내러티브의 전환, 성장과 비용의 공방",
+      "title": "연말맞이\n                        \n                            \n                                연말맞이\n                                \n                                    연말맞이",
       "ticker": null,
-      "authors": "리서치센터 투자전략실",
-      "broker": "LS증권",
-      "report_idx": "655034",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655034"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "기업",
-      "title": "두산에너빌리티(034020) 가스터빈은 이미 든든하고, 원전이 상방을 연다!\n                        \n                            \n                                두산에너빌리티(034020) 가스터빈은 이미 든든하고, 원전이 상방을 연다!\n                                \n                                    가스터빈은 이미 든든하고, 원전이 상방을 연다!",
-      "ticker": "034020",
-      "authors": "김도엽",
-      "broker": "유안타증권",
-      "report_idx": "655033",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655033"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "기업",
-      "title": "IPARK현대산업개발(294870) 마진은 올라왔고, 이제는 매출이 올라올 차례다! \n                        \n                            \n                                IPARK현대산업개발(294870) 마진은 올라왔고, 이제는 매출이 올라올 차례다! \n                                \n                                    마진은 올라왔고, 이제는 매출이 올라올 차례다!",
-      "ticker": "294870",
-      "authors": "김도엽",
-      "broker": "유안타증권",
-      "report_idx": "655032",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655032"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "기업",
-      "title": "현대건설(000720) 본업은 회복 중! 원전도 곧 몰려온다! \n                        \n                            \n                                현대건설(000720) 본업은 회복 중! 원전도 곧 몰려온다! \n                                \n                                    본업은 회복 중! 원전도 곧 몰려온다!",
-      "ticker": "000720",
-      "authors": "김도엽",
-      "broker": "유안타증권",
-      "report_idx": "655031",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655031"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "기업",
-      "title": "삼성E&A(028050) 모든 것이 청신호! \n                        \n                            \n                                삼성E&A(028050) 모든 것이 청신호! \n                                \n                                    모든 것이 청신호!",
-      "ticker": "028050",
-      "authors": "김도엽",
-      "broker": "유안타증권",
-      "report_idx": "655030",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655030"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "기업",
-      "title": "삼성물산(028260) 하이테크가 끌고, 배당이 더한다! \n                        \n                            \n                                삼성물산(028260) 하이테크가 끌고, 배당이 더한다! \n                                \n                                    하이테크가 끌고, 배당이 더한다!",
-      "ticker": "028260",
-      "authors": "김도엽",
-      "broker": "유안타증권",
-      "report_idx": "655029",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655029"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "시장",
-      "title": "YUANTA Research | Daily Digital Asset \n                        \n                            \n                                YUANTA Research   |   Daily Digital Asset \n                                \n                                    YUANTA Research | Daily Digital Asset",
-      "ticker": null,
-      "authors": "이환욱",
-      "broker": "유안타증권",
-      "report_idx": "655028",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655028"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "산업",
-      "title": "2027년, 기대는 끝났다! 이제 숫자가 답할 차례!\n                        \n                            \n                                2027년, 기대는 끝났다! 이제 숫자가 답할 차례!\n                                \n                                    2027년, 기대는 끝났다! 이제 숫자가 답할 차례!",
-      "ticker": null,
-      "authors": "김도엽",
-      "broker": "유안타증권",
-      "report_idx": "655027",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655027"
-    },
-    {
-      "date": "2026-12-18",
-      "category": "시장",
-      "title": "YUANTA DAILY MARKET VIEW\n                        \n                            \n                                YUANTA DAILY MARKET VIEW\n                                \n                                    YUANTA DAILY MARKET VIEW",
-      "ticker": null,
-      "authors": "리서치센터",
-      "broker": "유안타증권",
-      "report_idx": "655026",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655026"
+      "authors": "조준기",
+      "broker": "SK증권",
+      "report_idx": "655059",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655059"
     }
   ],
   "by_category": {
-    "시장": 7,
-    "기업": 7,
-    "산업": 6
+    "산업": 9,
+    "시장": 5,
+    "기업": 2,
+    "채권": 2,
+    "기타": 2
   },
   "top_tickers": [
     {
-      "ticker": "017670",
+      "ticker": "222800",
       "count": 1,
-      "sample_title": "SK텔레콤(017670) 실적은 쉬어가도 방향은 그대로\n                        \n                            \n                                SK텔레콤(017670) 실적은 쉬어가도 방향은 그대로\n                                \n                                    실적은 쉬어가도 방향은 그대로",
+      "sample_title": "심텍(222800) 업황 및 실적 호조세 지속 중 \n                        \n                            \n                                심텍(222800) 업황 및 실적 호조세 지속 중 \n                                \n                                    업황 및 실적 호조세 지속 중",
       "brokers": [
-        "IBK투자증권"
+        "한국IR협의회"
       ]
     },
     {
-      "ticker": "009150",
+      "ticker": "122870",
       "count": 1,
-      "sample_title": "삼성전기(009150) 예정된 분기 사상 최대 실적\n                        \n                            \n                                삼성전기(009150) 예정된 분기 사상 최대 실적\n                                \n                                    예정된 분기 사상 최대 실적",
+      "sample_title": "와이지엔터테인먼트(122870) TME와의 본격적 협업을 통한 IP 모멘텀 확대 \n                        \n                            \n                                와이지엔터테인먼트(122870) TME와의 본격적 협업을 통한 IP 모멘텀 확대 \n                                \n                                    TME와의 본격적 협업을 통한 IP 모멘텀 확대",
       "brokers": [
-        "IBK투자증권"
-      ]
-    },
-    {
-      "ticker": "034020",
-      "count": 1,
-      "sample_title": "두산에너빌리티(034020) 가스터빈은 이미 든든하고, 원전이 상방을 연다!\n                        \n                            \n                                두산에너빌리티(034020) 가스터빈은 이미 든든하고, 원전이 상방을 연다!\n                                \n                                    가스터빈은 이미 든든하고, 원전이 상방을 연다!",
-      "brokers": [
-        "유안타증권"
-      ]
-    },
-    {
-      "ticker": "294870",
-      "count": 1,
-      "sample_title": "IPARK현대산업개발(294870) 마진은 올라왔고, 이제는 매출이 올라올 차례다! \n                        \n                            \n                                IPARK현대산업개발(294870) 마진은 올라왔고, 이제는 매출이 올라올 차례다! \n                                \n                                    마진은 올라왔고, 이제는 매출이 올라올 차례다!",
-      "brokers": [
-        "유안타증권"
-      ]
-    },
-    {
-      "ticker": "000720",
-      "count": 1,
-      "sample_title": "현대건설(000720) 본업은 회복 중! 원전도 곧 몰려온다! \n                        \n                            \n                                현대건설(000720) 본업은 회복 중! 원전도 곧 몰려온다! \n                                \n                                    본업은 회복 중! 원전도 곧 몰려온다!",
-      "brokers": [
-        "유안타증권"
-      ]
-    },
-    {
-      "ticker": "028050",
-      "count": 1,
-      "sample_title": "삼성E&A(028050) 모든 것이 청신호! \n                        \n                            \n                                삼성E&A(028050) 모든 것이 청신호! \n                                \n                                    모든 것이 청신호!",
-      "brokers": [
-        "유안타증권"
-      ]
-    },
-    {
-      "ticker": "028260",
-      "count": 1,
-      "sample_title": "삼성물산(028260) 하이테크가 끌고, 배당이 더한다! \n                        \n                            \n                                삼성물산(028260) 하이테크가 끌고, 배당이 더한다! \n                                \n                                    하이테크가 끌고, 배당이 더한다!",
-      "brokers": [
-        "유안타증권"
+        "한화투자증권"
       ]
     }
   ],
