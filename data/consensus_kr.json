@@ -3,266 +3,250 @@
   "source_url": "https://consensus.hankyung.com/",
   "reports": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "시장",
       "title": "wake up! 아침에 슼\n                        \n                            \n                                wake up! 아침에 슼\n                                \n                                    wake up! 아침에 슼",
       "ticker": null,
       "authors": "SK증권 리서치센터",
       "broker": "SK증권",
-      "report_idx": "655103",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655103"
+      "report_idx": "655127",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655127"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "산업",
-      "title": "[전략COMMENT] 저가 매력을 짓누르는 공포 심리 \n                        \n                            \n                                [전략COMMENT] 저가 매력을 짓누르는 공포 심리 \n                                \n                                    [전략COMMENT] 저가 매력을 짓누르는 공포 심리",
+      "title": "Weekly Amazon Beauty Check\n                        \n                            \n                                Weekly Amazon Beauty Check\n                                \n                                    Weekly Amazon Beauty Check",
       "ticker": null,
-      "authors": "강대승",
+      "authors": "형권훈",
       "broker": "SK증권",
-      "report_idx": "655102",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655102"
+      "report_idx": "655126",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655126"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "산업",
-      "title": "관심 있게 볼 중소형 증권사\n                        \n                            \n                                관심 있게 볼 중소형 증권사\n                                \n                                    관심 있게 볼 중소형 증권사",
+      "title": "11 월 여수신 동향 – 조달 구조 개선은 여전히 어려운 상황 \n                        \n                            \n                                11 월 여수신 동향 – 조달 구조 개선은 여전히 어려운 상황 \n                                \n                                    11 월 여수신 동향 – 조달 구조 개선은 여전히 어려운 상황",
       "ticker": null,
-      "authors": "우도형",
-      "broker": "유안타증권",
-      "report_idx": "655101",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655101"
+      "authors": "장영임",
+      "broker": "SK증권",
+      "report_idx": "655125",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655125"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "category": "산업",
+      "title": "Global Carbon Daily\n                        \n                            \n                                Global Carbon Daily\n                                \n                                    Global Carbon Daily",
+      "ticker": null,
+      "authors": "최관순",
+      "broker": "SK증권",
+      "report_idx": "655124",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655124"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "기업",
+      "title": "LG(003550) 안정적인 주주환원 재원 확보\n                        \n                            \n                                LG(003550) 안정적인 주주환원 재원 확보\n                                \n                                    안정적인 주주환원 재원 확보",
+      "ticker": "003550",
+      "authors": "이승웅, 김고은",
+      "broker": "유안타증권",
+      "report_idx": "655123",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655123"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "산업",
+      "title": "통신 weekly\n                        \n                            \n                                통신 weekly\n                                \n                                    통신 weekly",
+      "ticker": null,
+      "authors": "이승웅, 김고은",
+      "broker": "유안타증권",
+      "report_idx": "655122",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655122"
+    },
+    {
+      "date": "2026-12-23",
       "category": "시장",
       "title": "yuanta daily market view\n                        \n                            \n                                yuanta daily market view\n                                \n                                    yuanta daily market view",
       "ticker": null,
       "authors": "리서치센터",
       "broker": "유안타증권",
-      "report_idx": "655100",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655100"
+      "report_idx": "655121",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655121"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "category": "산업",
+      "title": "[이차전지] 불편한 진실_#1 순부채비율\n                        \n                            \n                                [이차전지] 불편한 진실_#1 순부채비율\n                                \n                                    [이차전지] 불편한 진실_#1 순부채비율",
+      "ticker": null,
+      "authors": "정경희",
+      "broker": "LS증권",
+      "report_idx": "655120",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655120"
+    },
+    {
+      "date": "2026-12-23",
       "category": "시장",
       "title": "start with ibks\n                        \n                            \n                                start with ibks\n                                \n                                    start with ibks",
       "ticker": null,
       "authors": "투자분석부",
       "broker": "IBK투자증권",
-      "report_idx": "655099",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655099"
+      "report_idx": "655119",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655119"
     },
     {
-      "date": "2026-12-22",
-      "category": "산업",
-      "title": "[인터넷/게임] IBKS Daily\n                        \n                            \n                                [인터넷/게임] IBKS Daily\n                                \n                                    [인터넷/게임] IBKS Daily",
-      "ticker": null,
-      "authors": "이승훈, 박상준",
-      "broker": "IBK투자증권",
-      "report_idx": "655098",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655098"
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "시장",
       "title": "ibks morning brief\n                        \n                            \n                                ibks morning brief\n                                \n                                    ibks morning brief",
       "ticker": null,
       "authors": "기간산업분석부·혁신기업분석부",
       "broker": "IBK투자증권",
-      "report_idx": "655097",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655097"
+      "report_idx": "655118",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655118"
     },
     {
-      "date": "2026-12-22",
-      "category": "기업",
-      "title": "LG유플러스(032640) 본업의 안정적 흐름 속 성과급 규모가 변수\n                        \n                            \n                                LG유플러스(032640) 본업의 안정적 흐름 속 성과급 규모가 변수\n                                \n                                    본업의 안정적 흐름 속 성과급 규모가 변수",
-      "ticker": "032640",
-      "authors": "김태현, 고혁진",
+      "date": "2026-12-23",
+      "category": "산업",
+      "title": "[인터넷/게임] IBKS Daily\n                        \n                            \n                                [인터넷/게임] IBKS Daily\n                                \n                                    [인터넷/게임] IBKS Daily",
+      "ticker": null,
+      "authors": "이승훈, 박상준",
       "broker": "IBK투자증권",
-      "report_idx": "655096",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655096"
+      "report_idx": "655117",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655117"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "기업",
-      "title": "에이엘티(172670) 메모리 컨트롤러가 이끄는 실적 도약 \n                        \n                            \n                                에이엘티(172670) 메모리 컨트롤러가 이끄는 실적 도약 \n                                \n                                    메모리 컨트롤러가 이끄는 실적 도약",
-      "ticker": "172670",
-      "authors": "오정하,권지승",
+      "title": "LG생활건강(051900) 2027년 사업 재편 및 수익성 정상화의 시기\n                        \n                            \n                                LG생활건강(051900) 2027년 사업 재편 및 수익성 정상화의 시기\n                                \n                                    2027년 사업 재편 및 수익성 정상화의 시기",
+      "ticker": "051900",
+      "authors": "조경진",
+      "broker": "IBK투자증권",
+      "report_idx": "655116",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655116"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "기업",
+      "title": "삼성전자(005930) 목표주가를 건드릴 변수는 없다\n                        \n                            \n                                삼성전자(005930) 목표주가를 건드릴 변수는 없다\n                                \n                                    목표주가를 건드릴 변수는 없다",
+      "ticker": "005930",
+      "authors": "김운호",
+      "broker": "IBK투자증권",
+      "report_idx": "655115",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655115"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "기업",
+      "title": "에스티팜(237690) 수주성장과 증설효과 실적 가시화가 재평가의 핵심 \n                        \n                            \n                                에스티팜(237690) 수주성장과 증설효과 실적 가시화가 재평가의 핵심 \n                                \n                                    수주성장과 증설효과 실적 가시화가 재평가의 핵심",
+      "ticker": "237690",
+      "authors": "박선영,정수현",
       "broker": "한국IR협의회",
-      "report_idx": "655095",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655095"
+      "report_idx": "655114",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655114"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "시장",
-      "title": "상상인 Macro Daily\n                        \n                            \n                                상상인 Macro Daily\n                                \n                                    상상인 Macro Daily",
+      "title": "주관 있는 주간 해석\n                        \n                            \n                                주관 있는 주간 해석\n                                \n                                    주관 있는 주간 해석",
       "ticker": null,
-      "authors": "투자전략팀",
+      "authors": "강혜성",
       "broker": "상상인증권",
-      "report_idx": "655093",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655093"
+      "report_idx": "655113",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655113"
     },
     {
-      "date": "2026-12-22",
-      "category": "기업",
-      "title": "LIG디펜스앤에어로스페이스(079550) 단기·중장기 모두 비중 확대에 매력적인 시점 \n                        \n                            \n                                LIG디펜스앤에어로스페이스(079550) 단기·중장기 모두 비중 확대에 매력적인 시점 \n                                \n                                    단기·중장기 모두 비중 확대에 매력적인 시점",
-      "ticker": "079550",
-      "authors": "채운샘",
+      "date": "2026-12-23",
+      "category": "시장",
+      "title": "연준의 마지막 인상, 주도주 복귀의 트리거 \n                        \n                            \n                                연준의 마지막 인상, 주도주 복귀의 트리거 \n                                \n                                    연준의 마지막 인상, 주도주 복귀의 트리거",
+      "ticker": null,
+      "authors": "하장권",
       "broker": "한화투자증권",
-      "report_idx": "655092",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655092"
+      "report_idx": "655112",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655112"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "산업",
-      "title": "연말 반등, 2027년을 준비할 시점 \n                        \n                            \n                                연말 반등, 2027년을 준비할 시점  \n                                \n                                    연말 반등, 2027년을 준비할 시점",
+      "title": "CES 2027에서 로봇과 함께 부각될 ‘자율주행’ \n                        \n                            \n                                CES 2027에서 로봇과 함께 부각될 ‘자율주행’ \n                                \n                                    CES 2027에서 로봇과 함께 부각될 ‘자율주행’",
       "ticker": null,
-      "authors": "김준영,김현비",
+      "authors": "김성래",
+      "broker": "한화투자증권",
+      "report_idx": "655111",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655111"
+    },
+    {
+      "date": "2026-12-23",
+      "category": "산업",
+      "title": "Starship 16차 테스트 발사 성공 코멘트 \n                        \n                            \n                                Starship 16차 테스트 발사 성공 코멘트 \n                                \n                                    Starship 16차 테스트 발사 성공 코멘트",
+      "ticker": null,
+      "authors": "정지수,박건영",
       "broker": "메리츠증권",
-      "report_idx": "655091",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655091"
+      "report_idx": "655110",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655110"
     },
     {
-      "date": "2026-12-22",
-      "category": "산업",
-      "title": "AI 의 비교우위, 세트의 선택적 기회 \n                        \n                            \n                                AI 의 비교우위, 세트의 선택적 기회 \n                                \n                                    AI 의 비교우위, 세트의 선택적 기회",
-      "ticker": null,
-      "authors": "양승수",
-      "broker": "메리츠증권",
-      "report_idx": "655090",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655090"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "산업",
-      "title": "F&B Morning Talk\n                        \n                            \n                                F&B Morning Talk\n                                \n                                    F&B Morning Talk",
-      "ticker": null,
-      "authors": "김정욱",
-      "broker": "메리츠증권",
-      "report_idx": "655089",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655089"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "산업",
-      "title": "나는 K-뷰티, 그 후 러브콜은 계속된다\n                        \n                            \n                                나는 K-뷰티,  그 후 러브콜은 계속된다\n                                \n                                    나는 K-뷰티, 그 후 러브콜은 계속된다",
-      "ticker": null,
-      "authors": "김다혜",
-      "broker": "대신증권",
-      "report_idx": "655088",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655088"
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "기업",
-      "title": "알멕(354320) 궤도 진입 준비 완료\n                        \n                            \n                                알멕(354320) 궤도 진입 준비 완료\n                                \n                                    궤도 진입 준비 완료",
-      "ticker": "354320",
-      "authors": "강민아",
+      "title": "SK텔레콤(017670) AIDC를 위한 실탄은 충분 \n                        \n                            \n                                SK텔레콤(017670) AIDC를 위한 실탄은 충분 \n                                \n                                    AIDC를 위한 실탄은 충분",
+      "ticker": "017670",
+      "authors": "김회재",
       "broker": "대신증권",
-      "report_idx": "655087",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655087"
+      "report_idx": "655109",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655109"
     },
     {
-      "date": "2026-12-22",
-      "category": "기업",
-      "title": "포스코인터내셔널(047050) 수확의 해 \n                        \n                            \n                                포스코인터내셔널(047050) 수확의 해 \n                                \n                                    수확의 해",
-      "ticker": "047050",
-      "authors": "강민아",
-      "broker": "대신증권",
-      "report_idx": "655086",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655086"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "기업",
-      "title": "고려아연(010130) 트럼프가 샤라웃한 주식\n                        \n                            \n                                고려아연(010130) 트럼프가 샤라웃한 주식\n                                \n                                    트럼프가 샤라웃한 주식",
-      "ticker": "010130",
-      "authors": "강민아",
-      "broker": "대신증권",
-      "report_idx": "655085",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655085"
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "category": "시장",
       "title": "morning meeting brief\n                        \n                            \n                                morning meeting brief\n                                \n                                    morning meeting brief",
       "ticker": null,
       "authors": "리서치센터",
       "broker": "대신증권",
-      "report_idx": "655084",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655084"
-    },
-    {
-      "date": "2026-12-22",
-      "category": "기업",
-      "title": "코스모로보틱스(439960) 미국 진출이 기대되는 영·유아용 재활로봇 전문기업\n                        \n                            \n                                코스모로보틱스(439960) 미국 진출이 기대되는 영·유아용 재활로봇 전문기업\n                                \n                                    미국 진출이 기대되는 영·유아용 재활로봇 전문기업",
-      "ticker": "439960",
-      "authors": "박종선",
-      "broker": "유진투자증권",
-      "report_idx": "655083",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655083"
+      "report_idx": "655108",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655108"
     }
   ],
   "by_category": {
-    "산업": 7,
-    "기업": 7,
-    "시장": 6
+    "산업": 8,
+    "시장": 7,
+    "기업": 5
   },
   "top_tickers": [
     {
-      "ticker": "032640",
+      "ticker": "003550",
       "count": 1,
-      "sample_title": "LG유플러스(032640) 본업의 안정적 흐름 속 성과급 규모가 변수\n                        \n                            \n                                LG유플러스(032640) 본업의 안정적 흐름 속 성과급 규모가 변수\n                                \n                                    본업의 안정적 흐름 속 성과급 규모가 변수",
+      "sample_title": "LG(003550) 안정적인 주주환원 재원 확보\n                        \n                            \n                                LG(003550) 안정적인 주주환원 재원 확보\n                                \n                                    안정적인 주주환원 재원 확보",
+      "brokers": [
+        "유안타증권"
+      ]
+    },
+    {
+      "ticker": "051900",
+      "count": 1,
+      "sample_title": "LG생활건강(051900) 2027년 사업 재편 및 수익성 정상화의 시기\n                        \n                            \n                                LG생활건강(051900) 2027년 사업 재편 및 수익성 정상화의 시기\n                                \n                                    2027년 사업 재편 및 수익성 정상화의 시기",
       "brokers": [
         "IBK투자증권"
       ]
     },
     {
-      "ticker": "172670",
+      "ticker": "005930",
       "count": 1,
-      "sample_title": "에이엘티(172670) 메모리 컨트롤러가 이끄는 실적 도약 \n                        \n                            \n                                에이엘티(172670) 메모리 컨트롤러가 이끄는 실적 도약 \n                                \n                                    메모리 컨트롤러가 이끄는 실적 도약",
+      "sample_title": "삼성전자(005930) 목표주가를 건드릴 변수는 없다\n                        \n                            \n                                삼성전자(005930) 목표주가를 건드릴 변수는 없다\n                                \n                                    목표주가를 건드릴 변수는 없다",
+      "brokers": [
+        "IBK투자증권"
+      ]
+    },
+    {
+      "ticker": "237690",
+      "count": 1,
+      "sample_title": "에스티팜(237690) 수주성장과 증설효과 실적 가시화가 재평가의 핵심 \n                        \n                            \n                                에스티팜(237690) 수주성장과 증설효과 실적 가시화가 재평가의 핵심 \n                                \n                                    수주성장과 증설효과 실적 가시화가 재평가의 핵심",
       "brokers": [
         "한국IR협의회"
       ]
     },
     {
-      "ticker": "079550",
+      "ticker": "017670",
       "count": 1,
-      "sample_title": "LIG디펜스앤에어로스페이스(079550) 단기·중장기 모두 비중 확대에 매력적인 시점 \n                        \n                            \n                                LIG디펜스앤에어로스페이스(079550) 단기·중장기 모두 비중 확대에 매력적인 시점 \n                                \n                                    단기·중장기 모두 비중 확대에 매력적인 시점",
-      "brokers": [
-        "한화투자증권"
-      ]
-    },
-    {
-      "ticker": "354320",
-      "count": 1,
-      "sample_title": "알멕(354320) 궤도 진입 준비 완료\n                        \n                            \n                                알멕(354320) 궤도 진입 준비 완료\n                                \n                                    궤도 진입 준비 완료",
+      "sample_title": "SK텔레콤(017670) AIDC를 위한 실탄은 충분 \n                        \n                            \n                                SK텔레콤(017670) AIDC를 위한 실탄은 충분 \n                                \n                                    AIDC를 위한 실탄은 충분",
       "brokers": [
         "대신증권"
-      ]
-    },
-    {
-      "ticker": "047050",
-      "count": 1,
-      "sample_title": "포스코인터내셔널(047050) 수확의 해 \n                        \n                            \n                                포스코인터내셔널(047050) 수확의 해 \n                                \n                                    수확의 해",
-      "brokers": [
-        "대신증권"
-      ]
-    },
-    {
-      "ticker": "010130",
-      "count": 1,
-      "sample_title": "고려아연(010130) 트럼프가 샤라웃한 주식\n                        \n                            \n                                고려아연(010130) 트럼프가 샤라웃한 주식\n                                \n                                    트럼프가 샤라웃한 주식",
-      "brokers": [
-        "대신증권"
-      ]
-    },
-    {
-      "ticker": "439960",
-      "count": 1,
-      "sample_title": "코스모로보틱스(439960) 미국 진출이 기대되는 영·유아용 재활로봇 전문기업\n                        \n                            \n                                코스모로보틱스(439960) 미국 진출이 기대되는 영·유아용 재활로봇 전문기업\n                                \n                                    미국 진출이 기대되는 영·유아용 재활로봇 전문기업",
-      "brokers": [
-        "유진투자증권"
       ]
     }
   ],
