@@ -3,259 +3,251 @@
   "source_url": "https://consensus.hankyung.com/",
   "reports": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "category": "기업",
-      "title": "삼성E&A(028050) 가이던스 달성은 무난! 다음은 2027년 수주! \n                        \n                            \n                                삼성E&A(028050) 가이던스 달성은 무난! 다음은 2027년 수주! \n                                \n                                    가이던스 달성은 무난! 다음은 2027년 수주!",
-      "ticker": "028050",
-      "authors": "김도엽",
-      "broker": "유안타증권",
-      "report_idx": "655147",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655147"
+      "title": "삼성전자(005930) 타이밍보다는 밸류에이션으로 접근 \n                        \n                            \n                                삼성전자(005930) 타이밍보다는 밸류에이션으로 접근 \n                                \n                                    타이밍보다는 밸류에이션으로 접근",
+      "ticker": "005930",
+      "authors": "고의영",
+      "broker": "iM증권",
+      "report_idx": "655172",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655172"
     },
     {
-      "date": "2026-12-24",
-      "category": "시장",
-      "title": "YUANTA DAILY MARKET VIEW\n                        \n                            \n                                YUANTA DAILY MARKET VIEW\n                                \n                                    YUANTA DAILY MARKET VIEW",
-      "ticker": null,
-      "authors": "리서치센터",
-      "broker": "유안타증권",
-      "report_idx": "655146",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655146"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "기업",
-      "title": "CJ대한통운(000120) CEO Investor Day Key Takeaways\n                        \n                            \n                                CJ대한통운(000120) CEO Investor Day Key Takeaways\n                                \n                                    CEO Investor Day Key Takeaways",
-      "ticker": "000120",
-      "authors": "이재혁",
-      "broker": "LS증권",
-      "report_idx": "655145",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655145"
-    },
-    {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "category": "산업",
-      "title": "불편한 진실_#2 전고체\n                        \n                            \n                                불편한 진실_#2 전고체\n                                \n                                    불편한 진실_#2 전고체",
+      "title": "[Auto With Robot] 자동차/로보틱스Weekly\n                        \n                            \n                                [Auto With Robot] 자동차/로보틱스Weekly\n                                \n                                    [Auto With Robot] 자동차/로보틱스Weekly",
       "ticker": null,
-      "authors": "정경희",
-      "broker": "LS증권",
-      "report_idx": "655144",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655144"
+      "authors": "이상수",
+      "broker": "iM증권",
+      "report_idx": "655171",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655171"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "category": "시장",
-      "title": "wake up! 아침에 슼\n                        \n                            \n                                wake up! 아침에 슼\n                                \n                                    wake up! 아침에 슼",
+      "title": "start with ibks\n                        \n                            \n                                start with ibks\n                                \n                                    start with ibks",
       "ticker": null,
-      "authors": "SK증권 리서치센터",
-      "broker": "SK증권",
-      "report_idx": "655143",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655143"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "산업",
-      "title": "Global Carbon Daily\n                        \n                            \n                                Global Carbon Daily\n                                \n                                    Global Carbon Daily",
-      "ticker": null,
-      "authors": "최관순",
-      "broker": "SK증권",
-      "report_idx": "655142",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655142"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "시장",
-      "title": "Daily Global Market Review\n                        \n                            \n                                Daily Global Market Review\n                                \n                                    Daily Global Market Review",
-      "ticker": null,
-      "authors": "리서치본부 투자분석부",
+      "authors": "투자분석부",
       "broker": "IBK투자증권",
-      "report_idx": "655141",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655141"
+      "report_idx": "655170",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655170"
     },
     {
-      "date": "2026-12-24",
-      "category": "시장",
-      "title": "ibks morning brief\n                        \n                            \n                                ibks morning brief\n                                \n                                    ibks morning brief",
-      "ticker": null,
-      "authors": "기간산업분석부·혁신기업분석부",
-      "broker": "IBK투자증권",
-      "report_idx": "655140",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655140"
-    },
-    {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "category": "산업",
       "title": "[인터넷/게임] IBKS Daily\n                        \n                            \n                                [인터넷/게임] IBKS Daily\n                                \n                                    [인터넷/게임] IBKS Daily",
       "ticker": null,
       "authors": "이승훈, 박상준",
       "broker": "IBK투자증권",
-      "report_idx": "655139",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655139"
+      "report_idx": "655169",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655169"
     },
     {
-      "date": "2026-12-24",
-      "category": "기업",
-      "title": "에이직랜드(445090) 메모리향 양산 확대, 본격적인 실적 성장 \n                        \n                            \n                                에이직랜드(445090) 메모리향 양산 확대, 본격적인 실적 성장 \n                                \n                                    메모리향 양산 확대, 본격적인 실적 성장",
-      "ticker": "445090",
-      "authors": "이나연,권지승",
-      "broker": "한국IR협의회",
-      "report_idx": "655138",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655138"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "기업",
-      "title": "애니플러스(310200) 본격화되는 사업모델 전환 \n                        \n                            \n                                애니플러스(310200) 본격화되는 사업모델 전환 \n                                \n                                    본격화되는 사업모델 전환",
-      "ticker": "310200",
-      "authors": "김태현,김혜인",
-      "broker": "한국IR협의회",
-      "report_idx": "655137",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655137"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "기업",
-      "title": "아이언디바이스(464500) 오디오를 넘어 전력제어 IC로 \n                        \n                            \n                                아이언디바이스(464500) 오디오를 넘어 전력제어 IC로 \n                                \n                                    오디오를 넘어 전력제어 IC로",
-      "ticker": "464500",
-      "authors": "오정하,권지승",
-      "broker": "한국IR협의회",
-      "report_idx": "655136",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655136"
-    },
-    {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "category": "시장",
-      "title": "상상인 Macro Daily\n                        \n                            \n                                상상인 Macro Daily\n                                \n                                    상상인 Macro Daily",
+      "title": "wake up! 아침에 슼\n                        \n                            \n                                wake up! 아침에 슼\n                                \n                                    wake up! 아침에 슼",
       "ticker": null,
-      "authors": "투자전략팀",
-      "broker": "상상인증권",
-      "report_idx": "655135",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655135"
+      "authors": "SK증권 리서치센터",
+      "broker": "SK증권",
+      "report_idx": "655168",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655168"
     },
     {
-      "date": "2026-12-24",
-      "category": "기업",
-      "title": "달바글로벌(483650) 성장의 속도 조절, 글로벌 확장은 지속 \n                        \n                            \n                                달바글로벌(483650) 성장의 속도 조절, 글로벌 확장은 지속 \n                                \n                                    성장의 속도 조절, 글로벌 확장은 지속",
-      "ticker": "483650",
-      "authors": "박신애,김건우",
-      "broker": "메리츠증권",
-      "report_idx": "655134",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655134"
+      "date": "2026-12-28",
+      "category": "산업",
+      "title": "실손보험료 인상 폭 확대: 위험손해율 개선추세 지속 예상\n                        \n                            \n                                실손보험료 인상 폭 확대: 위험손해율 개선추세 지속 예상\n                                \n                                    실손보험료 인상 폭 확대: 위험손해율 개선추세 지속 예상",
+      "ticker": null,
+      "authors": "전배승",
+      "broker": "LS증권",
+      "report_idx": "655167",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655167"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "category": "시장",
+      "title": "유안타 클라스: Weekly Hot Stocks \n                        \n                            \n                                유안타 클라스: Weekly Hot Stocks \n                                \n                                    유안타 클라스: Weekly Hot Stocks",
+      "ticker": null,
+      "authors": "리서치센터",
+      "broker": "유안타증권",
+      "report_idx": "655166",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655166"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "시장",
+      "title": "YUANTA DAILY MARKET VIEW\n                        \n                            \n                                YUANTA DAILY MARKET VIEW\n                                \n                                    YUANTA DAILY MARKET VIEW",
+      "ticker": null,
+      "authors": "리서치센터",
+      "broker": "유안타증권",
+      "report_idx": "655165",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655165"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "산업",
+      "title": "K-뷰티 브랜드, 성장 프리미엄 재평가\n                        \n                            \n                                K-뷰티 브랜드, 성장 프리미엄 재평가\n                                \n                                    K-뷰티 브랜드, 성장 프리미엄 재평가",
+      "ticker": null,
+      "authors": "송지연",
+      "broker": "상상인증권",
+      "report_idx": "655164",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655164"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "채권",
+      "title": "보험사와 초장기채 시장 \n                        \n                            \n                                보험사와 초장기채 시장 \n                                \n                                    보험사와 초장기채 시장",
+      "ticker": null,
+      "authors": "김성수",
+      "broker": "한화투자증권",
+      "report_idx": "655163",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655163"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "산업",
+      "title": "천천히 강렬하게 \n                        \n                            \n                                천천히 강렬하게 \n                                \n                                    천천히 강렬하게",
+      "ticker": null,
+      "authors": "박수영",
+      "broker": "한화투자증권",
+      "report_idx": "655162",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655162"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "기업",
+      "title": "기아(000270) 멀티플 반전 요소를 기다리는 ’27년 \n                        \n                            \n                                기아(000270) 멀티플 반전 요소를 기다리는 ’27년 \n                                \n                                    멀티플 반전 요소를 기다리는 ’27년",
+      "ticker": "000270",
+      "authors": "김성래",
+      "broker": "한화투자증권",
+      "report_idx": "655161",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655161"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "기업",
+      "title": "현대차(005380) 실적보단 밸류에이션 매력도 부각이 중요할 ’27년\n                        \n                            \n                                현대차(005380) 실적보단 밸류에이션 매력도 부각이 중요할 ’27년\n                                \n                                    실적보단 밸류에이션 매력도 부각이 중요할 ’27년",
+      "ticker": "005380",
+      "authors": "김성래",
+      "broker": "한화투자증권",
+      "report_idx": "655160",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655160"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "산업",
+      "title": "’27년 완성차 주가는 실적보다 멀티플이 중요 \n                        \n                            \n                                ’27년 완성차 주가는 실적보다 멀티플이 중요 \n                                \n                                    ’27년 완성차 주가는 실적보다 멀티플이 중요",
+      "ticker": null,
+      "authors": "김성래",
+      "broker": "한화투자증권",
+      "report_idx": "655159",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655159"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "산업",
       "title": "F&B Morning Talk\n                        \n                            \n                                F&B Morning Talk\n                                \n                                    F&B Morning Talk",
       "ticker": null,
       "authors": "김정욱",
       "broker": "메리츠증권",
-      "report_idx": "655133",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655133"
+      "report_idx": "655158",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655158"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "category": "산업",
-      "title": "항상 엔진을 켜둘게 \n                        \n                            \n                                 항상 엔진을 켜둘게 \n                                \n                                     항상 엔진을 켜둘게",
+      "title": "12차 전기본의 원전 증설 규 모 서프라이즈 기대\n                        \n                            \n                                12차 전기본의 원전 증설 규 모 서프라이즈 기대\n                                \n                                    12차 전기본의 원전 증설 규 모 서프라이즈 기대",
       "ticker": null,
-      "authors": "이지니",
+      "authors": "허민호",
       "broker": "대신증권",
-      "report_idx": "655132",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655132"
+      "report_idx": "655157",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655157"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
+      "category": "기업",
+      "title": "한전KPS(051600) 중장기 원전 정비 확대, 실적 턴어라운드 시작\n                        \n                            \n                                한전KPS(051600) 중장기 원전 정비 확대,  실적 턴어라운드 시작\n                                \n                                    중장기 원전 정비 확대, 실적 턴어라운드 시작",
+      "ticker": "051600",
+      "authors": "허민호",
+      "broker": "대신증권",
+      "report_idx": "655156",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655156"
+    },
+    {
+      "date": "2026-12-28",
       "category": "시장",
       "title": "morning meeting brief\n                        \n                            \n                                morning meeting brief\n                                \n                                    morning meeting brief",
       "ticker": null,
       "authors": "리서치센터",
       "broker": "대신증권",
-      "report_idx": "655131",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655131"
+      "report_idx": "655155",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655155"
     },
     {
-      "date": "2026-12-24",
-      "category": "산업",
-      "title": "FDA 허가에서 보험급여까지 RAPID하게 \n                        \n                            \n                                FDA 허가에서 보험급여까지 RAPID하게 \n                                \n                                    FDA 허가에서 보험급여까지 RAPID하게",
+      "date": "2026-12-28",
+      "category": "시장",
+      "title": "morning meeting brief\n                        \n                            \n                                morning meeting brief\n                                \n                                    morning meeting brief",
       "ticker": null,
-      "authors": "이다빈",
+      "authors": "리서치센터",
+      "broker": "대신증권",
+      "report_idx": "655154",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655154"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "기업",
+      "title": "티씨케이(064760) 높아지는 이익, 낮아지는 눈높이\n                        \n                            \n                                티씨케이(064760) 높아지는 이익, 낮아지는 눈높이\n                                \n                                    높아지는 이익, 낮아지는 눈높이",
+      "ticker": "064760",
+      "authors": "손인준",
       "broker": "유진투자증권",
-      "report_idx": "655130",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655130"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "산업",
-      "title": "스페이스X, 스타쉽 1·2단 완전 회수 성공 \n                        \n                            \n                                스페이스X, 스타쉽 1·2단 완전 회수 성공 \n                                \n                                    스페이스X, 스타쉽 1·2단 완전 회수 성공",
-      "ticker": null,
-      "authors": "정의훈",
-      "broker": "유진투자증권",
-      "report_idx": "655129",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655129"
-    },
-    {
-      "date": "2026-12-24",
-      "category": "",
-      "title": "Daily Forex Live\n                        \n                            \n                                Daily Forex Live\n                                \n                                    Daily Forex Live",
-      "ticker": null,
-      "authors": "민경원,임환열",
-      "broker": "우리은행",
-      "report_idx": "655128",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655128"
+      "report_idx": "655153",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655153"
     }
   ],
   "by_category": {
-    "시장": 7,
-    "기업": 6,
-    "산업": 6,
-    "기타": 1
+    "산업": 8,
+    "시장": 6,
+    "기업": 5,
+    "채권": 1
   },
   "top_tickers": [
     {
-      "ticker": "028050",
+      "ticker": "005930",
       "count": 1,
-      "sample_title": "삼성E&A(028050) 가이던스 달성은 무난! 다음은 2027년 수주! \n                        \n                            \n                                삼성E&A(028050) 가이던스 달성은 무난! 다음은 2027년 수주! \n                                \n                                    가이던스 달성은 무난! 다음은 2027년 수주!",
+      "sample_title": "삼성전자(005930) 타이밍보다는 밸류에이션으로 접근 \n                        \n                            \n                                삼성전자(005930) 타이밍보다는 밸류에이션으로 접근 \n                                \n                                    타이밍보다는 밸류에이션으로 접근",
       "brokers": [
-        "유안타증권"
+        "iM증권"
       ]
     },
     {
-      "ticker": "000120",
+      "ticker": "000270",
       "count": 1,
-      "sample_title": "CJ대한통운(000120) CEO Investor Day Key Takeaways\n                        \n                            \n                                CJ대한통운(000120) CEO Investor Day Key Takeaways\n                                \n                                    CEO Investor Day Key Takeaways",
+      "sample_title": "기아(000270) 멀티플 반전 요소를 기다리는 ’27년 \n                        \n                            \n                                기아(000270) 멀티플 반전 요소를 기다리는 ’27년 \n                                \n                                    멀티플 반전 요소를 기다리는 ’27년",
       "brokers": [
-        "LS증권"
+        "한화투자증권"
       ]
     },
     {
-      "ticker": "445090",
+      "ticker": "005380",
       "count": 1,
-      "sample_title": "에이직랜드(445090) 메모리향 양산 확대, 본격적인 실적 성장 \n                        \n                            \n                                에이직랜드(445090) 메모리향 양산 확대, 본격적인 실적 성장 \n                                \n                                    메모리향 양산 확대, 본격적인 실적 성장",
+      "sample_title": "현대차(005380) 실적보단 밸류에이션 매력도 부각이 중요할 ’27년\n                        \n                            \n                                현대차(005380) 실적보단 밸류에이션 매력도 부각이 중요할 ’27년\n                                \n                                    실적보단 밸류에이션 매력도 부각이 중요할 ’27년",
       "brokers": [
-        "한국IR협의회"
+        "한화투자증권"
       ]
     },
     {
-      "ticker": "310200",
+      "ticker": "051600",
       "count": 1,
-      "sample_title": "애니플러스(310200) 본격화되는 사업모델 전환 \n                        \n                            \n                                애니플러스(310200) 본격화되는 사업모델 전환 \n                                \n                                    본격화되는 사업모델 전환",
+      "sample_title": "한전KPS(051600) 중장기 원전 정비 확대, 실적 턴어라운드 시작\n                        \n                            \n                                한전KPS(051600) 중장기 원전 정비 확대,  실적 턴어라운드 시작\n                                \n                                    중장기 원전 정비 확대, 실적 턴어라운드 시작",
       "brokers": [
-        "한국IR협의회"
+        "대신증권"
       ]
     },
     {
-      "ticker": "464500",
+      "ticker": "064760",
       "count": 1,
-      "sample_title": "아이언디바이스(464500) 오디오를 넘어 전력제어 IC로 \n                        \n                            \n                                아이언디바이스(464500) 오디오를 넘어 전력제어 IC로 \n                                \n                                    오디오를 넘어 전력제어 IC로",
+      "sample_title": "티씨케이(064760) 높아지는 이익, 낮아지는 눈높이\n                        \n                            \n                                티씨케이(064760) 높아지는 이익, 낮아지는 눈높이\n                                \n                                    높아지는 이익, 낮아지는 눈높이",
       "brokers": [
-        "한국IR협의회"
-      ]
-    },
-    {
-      "ticker": "483650",
-      "count": 1,
-      "sample_title": "달바글로벌(483650) 성장의 속도 조절, 글로벌 확장은 지속 \n                        \n                            \n                                달바글로벌(483650) 성장의 속도 조절, 글로벌 확장은 지속 \n                                \n                                    성장의 속도 조절, 글로벌 확장은 지속",
-      "brokers": [
-        "메리츠증권"
+        "유진투자증권"
       ]
     }
   ],
