@@ -1,5 +1,5 @@
 {
-  "_as_of": "2026-12-30",
+  "_as_of": "2026-12-31",
   "AAPL": {
     "name": "Apple",
     "theme": "빅테크",
@@ -18,7 +18,7 @@
     "pt_mean": 350.33212,
     "pt_high": 425.0,
     "pt_low": 250.0,
-    "price": 343.62
+    "price": 340.7522
   },
   "MSFT": {
     "name": "Microsoft",
@@ -38,7 +38,7 @@
     "pt_mean": 635.32465,
     "pt_high": 870.0,
     "pt_low": 440.0,
-    "price": 460.76
+    "price": 464.0735
   },
   "GOOGL": {
     "name": "Alphabet",
@@ -55,10 +55,10 @@
       54
     ],
     "prev_buy": 57,
-    "pt_mean": 393.4432,
+    "pt_mean": 393.43787,
     "pt_high": 500.0,
     "pt_low": 300.0,
-    "price": 284.925
+    "price": 281.635
   },
   "AMZN": {
     "name": "Amazon",
@@ -78,7 +78,7 @@
     "pt_mean": 327.2036,
     "pt_high": 405.0,
     "pt_low": 230.0,
-    "price": 272.54
+    "price": 273.97
   },
   "META": {
     "name": "Meta Platforms",
@@ -98,7 +98,7 @@
     "pt_mean": 840.88336,
     "pt_high": 1050.0,
     "pt_low": 685.0,
-    "price": 725.4558
+    "price": 709.6099
   },
   "TSLA": {
     "name": "Tesla",
@@ -118,7 +118,7 @@
     "pt_mean": 407.37326,
     "pt_high": 600.0,
     "pt_low": 128.11,
-    "price": 385.76
+    "price": 385.3956
   },
   "NVDA": {
     "name": "NVIDIA",
@@ -135,10 +135,10 @@
       51
     ],
     "prev_buy": 59,
-    "pt_mean": 233.3939,
+    "pt_mean": 231.90237,
     "pt_high": 360.0,
     "pt_low": 135.0,
-    "price": 141.09
+    "price": 137.42
   },
   "AVGO": {
     "name": "Broadcom",
@@ -158,7 +158,7 @@
     "pt_mean": 502.06512,
     "pt_high": 690.0,
     "pt_low": 350.0,
-    "price": 403.61
+    "price": 397.4
   },
   "AMD": {
     "name": "AMD",
@@ -178,7 +178,7 @@
     "pt_mean": 643.3347,
     "pt_high": 1250.0,
     "pt_low": 500.0,
-    "price": 480.69
+    "price": 478.3
   },
   "TSM": {
     "name": "TSMC",
@@ -198,7 +198,7 @@
     "pt_mean": 592.09296,
     "pt_high": 1000.0,
     "pt_low": 440.0,
-    "price": 344.905
+    "price": 343.135
   },
   "MU": {
     "name": "Micron",
@@ -218,7 +218,7 @@
     "pt_mean": 1287.3696,
     "pt_high": 3000.0,
     "pt_low": 361.0,
-    "price": 730.3299
+    "price": 703.845
   },
   "ASML": {
     "name": "ASML",
@@ -235,10 +235,10 @@
       38
     ],
     "prev_buy": 38,
-    "pt_mean": 1958.9712,
-    "pt_high": 2801.7104,
-    "pt_low": 824.6003,
-    "price": 1384.14
+    "pt_mean": 1951.4832,
+    "pt_high": 2791.0012,
+    "pt_low": 821.4483,
+    "price": 1369.29
   },
   "ARM": {
     "name": "Arm Holdings",
@@ -258,7 +258,7 @@
     "pt_mean": 264.905,
     "pt_high": 500.0,
     "pt_low": 125.0,
-    "price": 184.0673
+    "price": 176.1326
   },
   "MRVL": {
     "name": "Marvell",
@@ -278,7 +278,7 @@
     "pt_mean": 254.8569,
     "pt_high": 370.0,
     "pt_low": 145.0,
-    "price": 159.5301
+    "price": 158.63
   },
   "QCOM": {
     "name": "Qualcomm",
@@ -298,6 +298,6 @@
     "pt_mean": 188.86208,
     "pt_high": 305.0,
     "pt_low": 100.0,
-    "price": 163.33
+    "price": 161.42
   }
 }
